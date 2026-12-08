@@ -1,0 +1,277 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #080b14;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 42px;
+  letter-spacing: -2px;
+}
+
+header h1 span {
+  color: #8b7cff;
+}
+
+header p {
+  color: #9299ad;
+  margin-top: 8px;
+}
+
+.level-box {
+  background: #121827;
+  border: 1px solid #252d40;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.level-box label {
+  color: #a99cff;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+select {
+  background: #090e1b;
+  color: white;
+  border: 1px solid #303a50;
+  padding: 12px;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.stat {
+  background: #121827;
+  border: 1px solid #252d40;
+  padding: 20px 10px;
+  border-radius: 13px;
+  text-align: center;
+}
+
+.stat h2 {
+  color: #a99cff;
+  font-size: 28px;
+}
+
+.stat p {
+  color: #9299ad;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.editor {
+  background: #121827;
+  border: 1px solid #252d40;
+  border-radius: 16px;
+  padding: 22px;
+}
+
+.editor-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+#language {
+  color: #a99cff;
+  font-weight: bold;
+}
+
+#status {
+  color: #9299ad;
+}
+
+.code-display {
+  background: #090e1b;
+  border: 1px solid #303a50;
+  border-radius: 10px;
+  padding: 18px;
+  min-height: 180px;
+  color: #9299ad;
+  font-family: Consolas, monospace;
+  font-size: 15px;
+  line-height: 1.9;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.code-display span.correct {
+  color: #53d69a;
+}
+
+.code-display span.incorrect {
+  color: #ff647c;
+  background: #48202d;
+}
+
+.code-display span.current {
+  border-left: 2px solid #a99cff;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  margin-top: 15px;
+  padding: 16px;
+  background: #090e1b;
+  color: white;
+  border: 1px solid #303a50;
+  border-radius: 10px;
+  outline: none;
+  resize: vertical;
+  font-family: Consolas, monospace;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+textarea:focus {
+  border-color: #8b7cff;
+}
+
+textarea:disabled {
+  opacity: 0.5;
+}
+
+.progress {
+  height: 7px;
+  background: #283146;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 18px;
+}
+
+#progress-bar {
+  height: 100%;
+  width: 0%;
+  background: #8b7cff;
+  transition: width 0.2s;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  background: #8b7cff;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #7463ed;
+}
+
+.result {
+  margin-top: 22px;
+  padding: 25px;
+  text-align: center;
+  background: #121827;
+  border: 1px solid #252d40;
+  border-radius: 15px;
+}
+
+.result h2 {
+  color: #53d69a;
+  margin-bottom: 8px;
+}
+
+.result > p {
+  color: #9299ad;
+}
+
+.result-details {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.result-details span {
+  color: #a99cff;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.result-details p {
+  color: #9299ad;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+footer {
+  text-align: center;
+  color: #737c91;
+  font-size: 12px;
+  margin-top: 25px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 550px) {
+  header h1 {
+    font-size: 34px;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .editor {
+    padding: 14px;
+  }
+
+  .code-display,
+  textarea {
+    font-size: 13px;
+  }
+
+  .level-box {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  select {
+    width: 100%;
+  }
+}

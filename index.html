@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Typing Challenge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <header>
+      <h1>Code<span>Rush.</span></h1>
+      <p>Test your real coding speed</p>
+    </header>
+
+    <section class="level-box">
+      <label for="level">SELECT DIFFICULTY</label>
+
+      <select id="level">
+        <option value="beginner">Beginner</option>
+        <option value="intermediate">Intermediate</option>
+        <option value="advanced">Advanced</option>
+      </select>
+    </section>
+
+    <section class="stats">
+      <div class="stat">
+        <h2 id="wpm">0</h2>
+        <p>WPM</p>
+      </div>
+
+      <div class="stat">
+        <h2 id="accuracy">100%</h2>
+        <p>Accuracy</p>
+      </div>
+
+      <div class="stat">
+        <h2 id="timer">60</h2>
+        <p>Seconds</p>
+      </div>
+
+      <div class="stat">
+        <h2 id="mistakes">0</h2>
+        <p>Mistakes</p>
+      </div>
+    </section>
+
+    <section class="editor">
+
+      <div class="editor-header">
+        <span id="language">HTML</span>
+        <span id="status">Ready to start</span>
+      </div>
+
+      <div id="code-display" class="code-display"></div>
+
+      <textarea
+        id="code-input"
+        placeholder="Start typing the code here..."
+        spellcheck="false"
+        autocomplete="off"
+        autocapitalize="off"
+        disabled
+      ></textarea>
+
+      <div class="progress">
+        <div id="progress-bar"></div>
+      </div>
+
+      <button id="restart">Start / Restart Challenge ↻</button>
+
+    </section>
+
+    <section id="result" class="result" hidden>
+      <h2>Challenge Completed!</h2>
+      <p>Your coding speed report</p>
+
+      <div class="result-details">
+        <div>
+          <span id="final-wpm">0</span>
+          <p>WPM</p>
+        </div>
+
+        <div>
+          <span id="final-accuracy">0%</span>
+          <p>Accuracy</p>
+        </div>
+
+        <div>
+          <span id="final-mistakes">0</span>
+          <p>Mistakes</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      Built with HTML, CSS & JavaScript
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
